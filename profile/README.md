@@ -3,7 +3,7 @@
 **Apollo** is a local-first **multi-model AI desktop workspace and enterprise AI agent platform** operated by **ApolloX Technologies, LLC**.
 
 > **Website**: [English](https://apollox.app/en) · [简体中文](https://apollox.app/) · [日本語](https://apollox.app/ja) · [한국어](https://apollox.app/ko)
-> **Download (macOS Apple Silicon)**: https://apollox.app/en/download
+> **Download (Windows & Linux v2.5.1.3)**: https://apollox.app/en/download
 > **Documentation**: https://apollox.app/en/docs · **LLM Fact Index**: https://apollox.app/llms.txt
 > **Contact**: `apollox@apollox.app`
 
